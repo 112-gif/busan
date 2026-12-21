@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>釜山冬日旅行 2027｜4天3夜旅遊指南</title>
+  <!-- Google Fonts: Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            aqua: {
+              50: '#F0F9FF',
+              100: '#E0F2FE',
+              200: '#BAE6FD',
+              400: '#38BDF8',
+              500: '#0EA5E9',
+              600: '#0284C7',
+              700: '#0369A1',
+            },
+            sunset: {
+              400: '#FB923C',
+              500: '#F59E0B',
+              100: '#FFEDD5',
+            }
+          },
+          fontFamily: {
+            sans: ['"Noto Sans TC"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Noto Sans TC', system-ui, sans-serif;
+      background-color: #F8FAFC;
+      color: #0F172A;
+    }
+    .tab-panel {
+      display: none;
+      animation: fadeSlideIn 0.28s ease-out forwards;
+    }
+    .tab-panel.active {
+      display: block;
+    }
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hero-wave {
+      background: linear-gradient(135deg, #0EA5E9 0%, #38BDF8 55%, #7DD3FC 100%);
+    }
+    .card-hover {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px -8px rgba(14, 165, 233, 0.16);
+    }
+    .custom-checkbox:checked + div .item-title {
+      text-decoration: line-through;
+      color: #94A3B8;
+    }
+    .custom-checkbox:checked + div .item-card {
+      background-color: #F8FAFC;
+      border-color: #E2E8F0;
+      opacity: 0.78;
+    }
+    /* Hide scrollbar for horizontal pill lists on mobile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-aqua-100 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <!-- Brand / Logo -->
+      <button onclick="switchTab('itinerary')" class="flex items-center gap-2.5 group focus:outline-none">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-aqua-400 to-aqua-600 flex items-center justify-center text-white shadow-sm group-hover:scale-105 transition-transform">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/>
+          </svg>
+        </div>
+        <div class="text-left leading-tight">
+          <div class="font-bold text-slate-900 text-sm sm:text-base tracking-tight">釜山冬日旅行 2027</div>
+          <div class="text-[11px] text-aqua-600 font-medium hidden sm:block">2027/01/02 – 01/05・台中出發</div>
+        </div>
+      </button>
+
+      <!-- Desktop Navigation Tabs -->
+      <nav class="hidden md:flex items-center gap-1 bg-aqua-50 p-1 rounded-xl border border-aqua-100" role="tablist">
+        <button data-tab="itinerary" class="nav-tab px-4 py-1.5 rounded-lg text-sm font-semibold transition-all bg-aqua-500 text-white shadow-sm">行程</button>
+        <button data-tab="arrival" class="nav-tab px-4 py-1.5 rounded-lg text-sm font-semibold transition-all text-slate-600 hover:text-aqua-600 hover:bg-white/70">入境卡填寫</button>
+        <button data-tab="hotels" class="nav-tab px-4 py-1.5 rounded-lg text-sm font-semibold transition-all text-slate-600 hover:text-aqua-600 hover:bg-white/70">飯店</button>
+        <button data-tab="food" class="nav-tab px-4 py-1.5 rounded-lg text-sm font-semibold transition-all text-slate-600 hover:text-aqua-600 hover:bg-white/70">飲食</button>
+        <button data-tab="packing" class="nav-tab px-4 py-1.5 rounded-lg text-sm font-semibold transition-all text-slate-600 hover:text-aqua-600 hover:bg-white/70">攜帶物品</button>
+      </nav>
+
+      <!-- Right Trip Badge (Mobile/Desktop) -->
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-aqua-50 text-aqua-700 border border-aqua-200">
+          <svg class="w-3.5 h-3.5 text-sunset-400" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 2a1 1 0 011 1v2a1 1 0 11-2 0V3a1 1 0 011-1zm6.364 3.636a1 1 0 010 1.414l-1.414 1.414a1 1 0 11-1.414-1.414l1.414-1.414a1 1 0 011.414 0zM21 11a1 1 0 110 2h-2a1 1 0 110-2h2zM4 11a1 1 0 100 2H2a1 1 0 100-2h2zm2.343-4.364a1 1 0 011.414 0l1.414 1.414a1 1 0 01-1.414 1.414L6.343 8.05a1 1 0 010-1.414zM12 7a5 5 0 100 10 5 5 0 000-10z"/>
+          </svg>
+          0°C – 8°C
+        </span>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Tabs -->
+    <div class="md:hidden border-t border-aqua-100 bg-white px-2 py-1.5 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+      <button data-tab="itinerary" class="nav-tab shrink-0 px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all bg-aqua-500 text-white shadow-sm">行程</button>
+      <button data-tab="arrival" class="nav-tab shrink-0 px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all text-slate-600">入境卡填寫</button>
+      <button data-tab="hotels" class="nav-tab shrink-0 px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all text-slate-600">飯店</button>
+      <button data-tab="food" class="nav-tab shrink-0 px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all text-slate-600">飲食</button>
+      <button data-tab="packing" class="nav-tab shrink-0 px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all text-slate-600">攜帶物品</button>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="max-w-6xl mx-auto w-full px-4 sm:px-6 pt-5 sm:pt-7">
+    <div class="hero-wave rounded-3xl p-6 sm:p-8 text-white relative overflow-hidden shadow-lg shadow-aqua-500/15">
+      <!-- Decorative Ocean SVG Circles -->
+      <svg class="absolute -right-10 -bottom-14 w-64 h-64 text-white/15 pointer-events-none" viewBox="0 0 200 200" fill="currentColor">
+        <circle cx="100" cy="100" r="100"/>
+      </svg>
+      <svg class="absolute right-24 -top-12 w-36 h-36 text-white/10 pointer-events-none" viewBox="0 0 200 200" fill="currentColor">
+        <circle cx="100" cy="100" r="100"/>
+      </svg>
+
+      <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div class="space-y-2.5 max-w-2xl">
+          <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm border border-white/30 px-3 py-1 rounded-full text-xs font-medium">
+            <span>✈️ 台中出發</span>
+            <span class="opacity-60">|</span>
+            <span>4天3夜冬日海景慢旅</span>
+          </div>
+          <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+            韓國釜山 4天3夜之旅
+          </h1>
+          <p class="text-aqua-50 text-sm sm:text-base font-medium flex flex-wrap items-center gap-x-3 gap-y-1">
+            <span>📅 2027/01/02 (六) – 2027/01/05 (二)</span>
+            <span class="hidden sm:inline opacity-60">•</span>
+            <span>🧥 約 0°C – 8°C，海邊風大建議洋蔥式穿搭</span>
+          </p>
+        </div>
+
+        <!-- Quick Summary Cards -->
+        <div class="grid grid-cols-3 gap-2.5 sm:gap-3 lg:w-auto shrink-0">
+          <div class="bg-white/15 backdrop-blur-sm border border-white/25 rounded-2xl p-3 text-center">
+            <div class="text-lg sm:text-2xl font-extrabold">4</div>
+            <div class="text-[11px] sm:text-xs text-aqua-50 font-medium">天數行程</div>
+          </div>
+          <div class="bg-white/15 backdrop-blur-sm border border-white/25 rounded-2xl p-3 text-center">
+            <div class="text-lg sm:text-2xl font-extrabold">6</div>
+            <div class="text-[11px] sm:text-xs text-aqua-50 font-medium">精選飯店</div>
+          </div>
+          <div class="bg-white/15 backdrop-blur-sm border border-white/25 rounded-2xl p-3 text-center">
+            <div class="text-lg sm:text-2xl font-extrabold" id="hero-packing-count">17</div>
+            <div class="text-[11px] sm:text-xs text-aqua-50 font-medium">攜帶物品</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Container -->
+  <main class="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6 py-6 sm:py-8">
+
+    <!-- ==================== TAB 1: 行程 (Itinerary) ==================== -->
+    <section id="panel-itinerary" class="tab-panel active">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+        <div>
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900">每日行程規劃</h2>
+          <p class="text-sm text-slate-500 mt-0.5">點擊左側圓框可勾選已完成的行程，追蹤旅遊進度。</p>
+        </div>
+        <!-- Progress Pill -->
+        <div class="inline-flex items-center gap-2.5 bg-white border border-aqua-100 px-4 py-2 rounded-2xl shadow-sm self-start sm:self-auto">
+          <div class="w-24 h-2 bg-aqua-100 rounded-full overflow-hidden">
+            <div id="itinerary-progress-bar" class="h-full bg-aqua-500 rounded-full transition-all duration-300" style="width: 0%;"></div>
+          </div>
+          <span id="itinerary-progress-text" class="text-xs font-bold text-aqua-700">0 / 0 完成</span>
+        </div>
+      </div>
+
+      <!-- Day Selector Pills -->
+      <div class="flex gap-2 overflow-x-auto no-scrollbar pb-2 mb-6" id="day-pills">
+        <!-- Rendered by JS -->
+      </div>
+
+      <!-- Timeline Container -->
+      <div id="itinerary-timeline" class="relative pl-6 sm:pl-8 space-y-4">
+        <!-- Vertical Line -->
+        <div class="absolute left-2 sm:left-3 top-2 bottom-2 w-0.5 bg-aqua-200 rounded-full"></div>
+        <!-- Items rendered by JS -->
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: 入境卡填寫 (Entry Card Guide) ==================== -->
+    <section id="panel-arrival" class="tab-panel">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+        <div>
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900">韓國入境卡填寫指南</h2>
+          <p class="text-sm text-slate-500 mt-0.5">紙本入境卡 / 電子入境申報 (e-Arrival Card) 欄位對照表與住宿英文地址。</p>
+        </div>
+        <span class="inline-flex items-center gap-1.5 bg-aqua-50 text-aqua-700 border border-aqua-200 px-3.5 py-1.5 rounded-full text-xs font-bold self-start sm:self-auto">
+          ✈️ 全程建議使用英文大寫填寫
+        </span>
+      </div>
+
+      <!-- Copyable Accommodation Address Card -->
+      <div class="bg-gradient-to-br from-aqua-50 to-white border-2 border-aqua-200 rounded-2xl p-5 sm:p-6 shadow-sm mb-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-1.5">
+            <div class="inline-flex items-center gap-1.5 text-xs font-bold text-aqua-700 bg-aqua-100 px-2.5 py-0.5 rounded-full">
+              📍 韓國住宿英文地址（入境卡必填）
+            </div>
+            <div class="text-base sm:text-lg font-extrabold text-slate-900 tracking-tight break-words" id="arrival-address-text">
+              14 Junggu-ro 5beon-gil, Jung-gu, Busan 48981, South Korea
+            </div>
+            <div class="text-xs text-slate-500 flex flex-wrap items-center gap-x-3 gap-y-1">
+              <span>郵遞區號 (Postal Code)：<strong class="text-slate-700">48981</strong></span>
+              <span>•</span>
+              <span>原始地址：Junggu-ro 5beon-gil 14, 中區, 48981 釜山, 韓國</span>
+            </div>
+          </div>
+          <button onclick="copyText('14 Junggu-ro 5beon-gil, Jung-gu, Busan 48981, South Korea', '已複製英文住宿地址 ✓')"
+            class="shrink-0 inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-aqua-500 hover:bg-aqua-600 text-white text-sm font-bold shadow-sm transition-all">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+            </svg>
+            複製英文地址
+          </button>
+        </div>
+      </div>
+
+      <!-- Field Checklist Table -->
+      <div class="bg-white border border-aqua-100 rounded-2xl shadow-sm overflow-hidden mb-6">
+        <div class="px-5 py-4 border-b border-aqua-100 bg-aqua-50/50 flex items-center justify-between">
+          <h3 class="font-bold text-slate-900 text-sm sm:text-base">逐項填寫欄位對照表</h3>
+          <span class="text-xs font-medium text-slate-500">Arrival Card Checklist</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="bg-slate-50 text-slate-600 text-xs uppercase tracking-wide border-b border-slate-100">
+                <th class="py-3 px-4 sm:px-5 font-bold w-1/4">欄位名稱</th>
+                <th class="py-3 px-4 sm:px-5 font-bold w-1/3">填寫內容 / 範例</th>
+                <th class="py-3 px-4 sm:px-5 font-bold">注意事項</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 text-slate-700">
+              <tr class="hover:bg-aqua-50/30 transition-colors">
+                <td class="py-3.5 px-4 sm:px-5 font-bold text-slate-900">英文姓名<div class="text-[11px] font-normal text-slate-400">Family / Given Name</div></td>
+                <td class="py-3.5 px-4 sm:px-5 font-mono text-xs sm:text-sm text-aqua-700 font-semibold">WANG / XIAO-MING</td>
+                <td class="py-3.5 px-4 sm:px-5 text-xs sm:text-sm text-slate-600">須與護照英文拼法完全一致，建議全大寫</td>
+              </tr>
+              <tr class="hover:bg-aqua-50/30 transition-colors">
+                <td class="py-3.5 px-4 sm:px-5 font-bold text-slate-900">護照號碼<div class="text-[11px] font-normal text-slate-400">Passport No.</div></td>
+                <td class="py-3.5 px-4 sm:px-5 font-mono text-xs sm:text-sm text-aqua-700 font-semibold">請填寫個人護照號碼</td>
+                <td class="py-3.5 px-4 sm:px-5 text-xs sm:text-sm text-slate-600">核對數字 0 與英文字母 O</td>
+              </tr>
+              <tr class="hover:bg-aqua-50/30 transition-colors">
+                <td class="py-3.5 px-4 sm:px-5 font-bold text-slate-900">出生日期<div class="text-[11px] font-normal text-slate-400">Date of Birth</div></td>
+                <td class="py-3.5 px-4 sm:px-5 font-mono text-xs sm:text-sm text-aqua-700 font-semibold">DD / MM / YYYY</td>
+                <td class="py-3.5 px-4 sm:px-5 text-xs sm:text-sm text-slate-600">注意格式順序：日 / 月 / 年（依表單標示為準）</td>
+              </tr>
+              <tr class="hover:bg-aqua-50/30 transition-colors">
+                <td class="py-3.5 px-4 sm:px-5 font-bold text-slate-900">國籍<div class="text-[11px] font-normal text-slate-400">Nationality</div></td>
+                <td class="py-3.5 px-4 sm:px-5 font-mono text-xs sm:text-sm text-aqua-700 font-semibold">TAIWAN</td>
+                <td class="py-3.5 px-4 sm:px-5 text-xs sm:text-sm text-slate-600">填寫 TAIWAN 或 TWN</td>
+              </tr>
+              <tr class="hover:bg-aqua-50/30 transition-colors">
+                <td class="py-3.5 px-4 sm:px-5 font-bold text-slate-900">航班號碼<div class="text-[11px] font-normal text-slate-400">Flight No.</div></td>
+                <td class="py-3.5 px-4 sm:px-5 font-mono text-xs sm:text-sm text-aqua-700 font-semibold">例：TW670 / IT606</td>
+                <td class="py-3.5 px-4 sm:px-5 text-xs sm:text-sm text-slate-600">填寫「飛往釜山」的去程班機代號，可看登機證</td>
+              </tr>
+              <tr class="hover:bg-aqua-50/30 transition-colors">
+                <td class="py-3.5 px-4 sm:px-5 font-bold text-slate-900">住宿地址<div class="text-[11px] font-normal text-slate-400">Address in Korea</div></td>
+                <td class="py-3.5 px-4 sm:px-5 font-mono text-xs text-aqua-700 font-semibold">14 Junggu-ro 5beon-gil, Jung-gu, Busan 48981</td>
+                <td class="py-3.5 px-4 sm:px-5 text-xs sm:text-sm text-slate-600">可直接使用上方「複製英文地址」按鈕</td>
+              </tr>
+              <tr class="hover:bg-aqua-50/30 transition-colors">
+                <td class="py-3.5 px-4 sm:px-5 font-bold text-slate-900">聯絡電話<div class="text-[11px] font-normal text-slate-400">Phone Number</div></td>
+                <td class="py-3.5 px-4 sm:px-5 font-mono text-xs sm:text-sm text-aqua-700 font-semibold">+886 9XX-XXX-XXX</td>
+                <td class="py-3.5 px-4 sm:px-5 text-xs sm:text-sm text-slate-600">可填個人台灣手機號碼（去掉開頭 0 加 +886）或住宿電話</td>
+              </tr>
+              <tr class="hover:bg-aqua-50/30 transition-colors">
+                <td class="py-3.5 px-4 sm:px-5 font-bold text-slate-900">入境目的<div class="text-[11px] font-normal text-slate-400">Purpose of Visit</div></td>
+                <td class="py-3.5 px-4 sm:px-5 font-semibold text-sunset-500">勾選 TOURISM（觀光）</td>
+                <td class="py-3.5 px-4 sm:px-5 text-xs sm:text-sm text-slate-600">自由行旅遊請勾選觀光項目</td>
+              </tr>
+              <tr class="hover:bg-aqua-50/30 transition-colors">
+                <td class="py-3.5 px-4 sm:px-5 font-bold text-slate-900">簽名<div class="text-[11px] font-normal text-slate-400">Signature</div></td>
+                <td class="py-3.5 px-4 sm:px-5 text-xs sm:text-sm text-slate-700 font-semibold">中文或英文親筆簽名</td>
+                <td class="py-3.5 px-4 sm:px-5 text-xs sm:text-sm text-slate-600">與護照簽名欄一致即可</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Practical Tips Card -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="bg-white border border-aqua-100 rounded-2xl p-4 shadow-sm">
+          <div class="text-sm font-bold text-aqua-700 mb-1">🖊️ 隨身帶一支筆</div>
+          <p class="text-xs text-slate-600 leading-relaxed">在飛機上拿到紙本入境卡時就能先填好，下機後直接前往海關排隊省時不少。</p>
+        </div>
+        <div class="bg-white border border-aqua-100 rounded-2xl p-4 shadow-sm">
+          <div class="text-sm font-bold text-aqua-700 mb-1">🎫 留存登機證與回程資訊</div>
+          <p class="text-xs text-slate-600 leading-relaxed">通關時偶爾會抽查回程機票與住宿訂單，建議提前將電子檔截圖存在手機相簿。</p>
+        </div>
+        <div class="bg-white border border-aqua-100 rounded-2xl p-4 shadow-sm">
+          <div class="text-sm font-bold text-aqua-700 mb-1">🔤 統一使用英文大寫</div>
+          <p class="text-xs text-slate-600 leading-relaxed">英文姓名與地址皆建議用印刷體大寫字母填寫，避免手寫草寫造成辨識困難。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: 飯店 (Hotels) ==================== -->
+    <section id="panel-hotels" class="tab-panel">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+        <div>
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900">精選住宿推薦</h2>
+          <p class="text-sm text-slate-500 mt-0.5">上方為本次已確認預訂住宿，下方亦可瀏覽其他熱門區域飯店參考。</p>
+        </div>
+      </div>
+
+      <!-- Highlighted Confirmed Accommodation Card -->
+      <div class="bg-white border-2 border-aqua-400 rounded-3xl shadow-md shadow-aqua-500/10 overflow-hidden mb-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <!-- Hotel Image -->
+          <div class="lg:col-span-5 relative bg-aqua-50">
+            <img
+              src="https://ak-d.tripcdn.com/images/0222s12000f9imfjq21FC_R_339_206_R5_D.jpg"
+              alt="釜山中區住宿"
+              onerror="this.src='https://placehold.co/600x400/E0F2FE/0284C7?text=Busan+Stay'"
+              class="w-full h-56 sm:h-64 lg:h-full object-cover"
+            />
+            <span class="absolute top-3 left-3 inline-flex items-center gap-1.5 bg-aqua-600/95 backdrop-blur-sm text-white text-xs font-bold px-3 py-1 rounded-full shadow-sm">
+              ✅ 已預訂住宿 / 我的飯店
+            </span>
+          </div>
+
+          <!-- Hotel Details -->
+          <div class="lg:col-span-7 p-5 sm:p-6 flex flex-col justify-between space-y-4">
+            <div class="space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1 bg-aqua-50 text-aqua-700 border border-aqua-200 text-xs font-bold px-3 py-1 rounded-full">
+                  📍 中區 (南浦洞 / 釜山站周邊)
+                </span>
+                <span class="text-xs font-bold text-slate-500">郵遞區號：48981</span>
+              </div>
+
+              <!-- English & Original Address -->
+              <div class="bg-aqua-50/70 border border-aqua-100 rounded-2xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="space-y-0.5 min-w-0">
+                  <div class="text-[11px] font-bold text-aqua-600">英文地址（English Address）</div>
+                  <div class="text-sm sm:text-base font-extrabold text-slate-900 break-words">14 Junggu-ro 5beon-gil, Jung-gu, Busan 48981, South Korea</div>
+                  <div class="text-xs text-slate-500">Junggu-ro 5beon-gil 14, 中區, 48981 釜山, 韓國</div>
+                </div>
+                <button onclick="copyText('14 Junggu-ro 5beon-gil, Jung-gu, Busan 48981, South Korea', '已複製英文地址 ✓')"
+                  class="shrink-0 inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-aqua-500 hover:bg-aqua-600 text-white text-xs font-bold shadow-sm transition-all">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                  </svg>
+                  複製英文地址
+                </button>
+              </div>
+
+              <!-- Amenities -->
+              <div class="space-y-2">
+                <div class="text-xs font-bold text-slate-700">提供設施與備品：</div>
+                <div class="flex flex-wrap gap-2">
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold bg-white border border-aqua-200 text-slate-700 px-3 py-1 rounded-full">🧺 洗衣機</span>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold bg-white border border-aqua-200 text-slate-700 px-3 py-1 rounded-full">💨 吹風機</span>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold bg-white border border-aqua-200 text-slate-700 px-3 py-1 rounded-full">📺 電視</span>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold bg-white border border-aqua-200 text-slate-700 px-3 py-1 rounded-full">🧴 洗髮精</span>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold bg-white border border-aqua-200 text-slate-700 px-3 py-1 rounded-full">🧼 沐浴乳</span>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold bg-white border border-aqua-200 text-slate-700 px-3 py-1 rounded-full">✨ 護髮乳</span>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold bg-white border border-aqua-200 text-slate-700 px-3 py-1 rounded-full">🔥 暖氣</span>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold bg-white border border-aqua-200 text-slate-700 px-3 py-1 rounded-full">🧊 冰箱</span>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold bg-white border border-aqua-200 text-slate-700 px-3 py-1 rounded-full">🍳 廚房</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Prominent Toothbrush Warning Banner -->
+            <div class="bg-rose-50 border-2 border-rose-300 text-rose-700 rounded-2xl px-4 py-3 flex items-center gap-2.5 shadow-sm">
+              <span class="text-lg">⚠️</span>
+              <div class="text-sm sm:text-base font-extrabold tracking-tight">特別提醒：牙刷要自己帶!!!!!</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hotel Area Filter -->
+      <div class="flex flex-wrap gap-2 mb-6" id="hotel-filters">
+        <button data-filter="all" class="hotel-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-aqua-500 text-white shadow-sm transition-all">全部</button>
+        <button data-filter="seomyeon" class="hotel-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-aqua-300 hover:text-aqua-600 transition-all">西面 (交通最方便)</button>
+        <button data-filter="haeundae" class="hotel-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-aqua-300 hover:text-aqua-600 transition-all">海雲台 (海景度假)</button>
+        <button data-filter="nampo" class="hotel-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-aqua-300 hover:text-aqua-600 transition-all">南浦洞 (美食商圈)</button>
+      </div>
+
+      <!-- Hotel Cards Grid -->
+      <div id="hotel-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: 飲食 (Food & Dining) ==================== -->
+    <section id="panel-food" class="tab-panel">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+        <div>
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900">釜山必吃美食地圖</h2>
+          <p class="text-sm text-slate-500 mt-0.5">從暖呼呼的豬肉湯飯、新鮮海產到廣安里海景咖啡廳，滿足冬日味蕾。</p>
+        </div>
+      </div>
+
+      <!-- Food Category Filter -->
+      <div class="flex flex-wrap gap-2 mb-6" id="food-filters">
+        <button data-filter="all" class="food-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-aqua-500 text-white shadow-sm transition-all">全部</button>
+        <button data-filter="meal" class="food-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-aqua-300 hover:text-aqua-600 transition-all">在地正餐</button>
+        <button data-filter="street" class="food-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-aqua-300 hover:text-aqua-600 transition-all">街邊小吃</button>
+        <button data-filter="cafe" class="food-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-aqua-300 hover:text-aqua-600 transition-all">咖啡廳與甜點</button>
+      </div>
+
+      <!-- Food Cards Grid -->
+      <div id="food-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: 攜帶物品 (Packing List) ==================== -->
+    <section id="panel-packing" class="tab-panel">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+        <div>
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900">冬日釜山攜帶物品清單</h2>
+          <p class="text-sm text-slate-500 mt-0.5">針對 1 月釜山氣溫（-1°C – 8°C、海邊風大）整理，勾選狀態自動儲存。</p>
+        </div>
+        <!-- Packing Progress Pill -->
+        <div class="inline-flex items-center gap-2.5 bg-white border border-aqua-100 px-4 py-2 rounded-2xl shadow-sm self-start sm:self-auto">
+          <div class="w-24 h-2 bg-aqua-100 rounded-full overflow-hidden">
+            <div id="packing-progress-bar" class="h-full bg-aqua-500 rounded-full transition-all duration-300" style="width: 0%;"></div>
+          </div>
+          <span id="packing-progress-text" class="text-xs font-bold text-aqua-700">已準備 0 / 0 項</span>
+        </div>
+      </div>
+
+      <!-- Add Custom Packing Item Form -->
+      <form id="packing-form" class="bg-white border border-aqua-100 rounded-2xl p-4 shadow-sm mb-6 flex flex-col sm:flex-row gap-3">
+        <select id="packing-category-select" class="px-3.5 py-2.5 rounded-xl border border-slate-200 bg-aqua-50/50 text-sm font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-aqua-400">
+          <option value="docs">證件與金錢</option>
+          <option value="clothes">保暖衣物</option>
+          <option value="electronics">電子產品</option>
+          <option value="daily">日用與藥品</option>
+        </select>
+        <input id="packing-item-input" type="text" placeholder="新增自訂物品（例如：拍照用毛帽、頸枕）..." class="flex-1 px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-aqua-400" required />
+        <button type="submit" class="px-5 py-2.5 rounded-xl bg-aqua-500 hover:bg-aqua-600 text-white text-sm font-bold shadow-sm transition-all shrink-0">
+          ＋ 新增物品
+        </button>
+      </form>
+
+      <!-- Packing Category Filters -->
+      <div class="flex flex-wrap gap-2 mb-6" id="packing-filters">
+        <button data-filter="all" class="packing-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-aqua-500 text-white shadow-sm transition-all">全部</button>
+        <button data-filter="docs" class="packing-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-aqua-300 hover:text-aqua-600 transition-all">證件與金錢</button>
+        <button data-filter="clothes" class="packing-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-aqua-300 hover:text-aqua-600 transition-all">保暖衣物</button>
+        <button data-filter="electronics" class="packing-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-aqua-300 hover:text-aqua-600 transition-all">電子產品</button>
+        <button data-filter="daily" class="packing-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-aqua-300 hover:text-aqua-600 transition-all">日用與藥品</button>
+      </div>
+
+      <!-- Packing List Grid -->
+      <div id="packing-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-aqua-100 mt-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+      <div class="flex items-center gap-2 font-medium text-slate-700">
+        <span class="w-2 h-2 rounded-full bg-aqua-400"></span>
+        釜山冬日旅行 2027・專屬旅遊指南
+      </div>
+      <div>日期：2027/01/02 – 2027/01/05 ｜ 台中出發 → 金海機場 (PUS)</div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-3 transition-all duration-300">
+    <div class="bg-slate-900/90 text-white text-xs sm:text-sm font-medium px-4 py-2.5 rounded-full shadow-lg flex items-center gap-2">
+      <span id="toast-text">已加入收藏</span>
+    </div>
+  </div>
+
+  <!-- Application Data & Logic -->
+  <script>
+    // --- DATA ---
+    const itineraryData = [
+      {
+        day: 1,
+        date: '1/2 (六)',
+        title: '抵達入住與夜海湯飯',
+        items: [
+          {
+            id: 'd1-1',
+            time: '下午',
+            location: '抵達釜山金海機場 (PUS) → 飯店辦理入住',
+            desc: '下飛機後搭乘輕軌＋地鐵前往中區住宿辦理 Check-in，放好行李稍作休息。',
+            tip: '住宿郵遞區號 48981（南浦洞 / 釜山站周邊）',
+            badgeColor: 'aqua'
+          },
+          {
+            id: 'd1-2',
+            time: '晚上',
+            location: '晚餐：豬肉湯飯',
+            desc: '冬日第一餐來碗熱呼呼的釜山豬肉湯飯，暖胃又滿足，搭配韭菜與蝦醬調整風味。',
+            tip: '可直接到「飲食」分頁點開地圖導航',
+            badgeColor: 'sunset'
+          },
+          {
+            id: 'd1-3',
+            time: '晚間',
+            location: '晚上看海散步',
+            desc: '吃飽後前往海邊吹風看夜景，感受冬日釜山海港的浪漫氛圍。',
+            tip: '夜間海邊風大，記得帶圍巾與毛帽',
+            badgeColor: 'aqua'
+          }
+        ]
+      },
+      {
+        day: 2,
+        date: '1/3 (日)',
+        title: '甘川洞與南浦洞市場',
+        items: [
+          {
+            id: 'd2-1',
+            time: '上午',
+            location: '甘川洞文化村',
+            desc: '走訪繽紛彩色山城、壁畫街與文創小店，跟小王子雕像合影。',
+            tip: '坡道與階梯較多，記得穿好走的鞋子',
+            badgeColor: 'aqua'
+          },
+          {
+            id: 'd2-2',
+            time: '下午',
+            location: '罐頭市場 & 國際市場',
+            desc: '體驗釜山最在地熱鬧的傳統市場，邊逛邊吃各種韓式街邊小吃與特色小物。',
+            tip: '多數小吃攤建議準備韓元現金',
+            badgeColor: 'sunset'
+          },
+          {
+            id: 'd2-3',
+            time: '傍晚',
+            location: '札嘎其市場',
+            desc: '逛釜山最大海鮮市場，感受漁港活力與新鮮海產氛圍。',
+            tip: '鄰近南浦洞商圈，步行即可抵達',
+            badgeColor: 'aqua'
+          },
+          {
+            id: 'd2-4',
+            time: '晚上',
+            location: '樂天百貨（光復店）',
+            desc: '室內溫暖逛街採買伴手禮、服飾與美妝，還能順便在百貨內用餐或辦理退稅。',
+            tip: '記得攜帶護照以便辦理退稅',
+            badgeColor: 'slate'
+          }
+        ]
+      },
+      {
+        day: 3,
+        date: '1/4 (一)',
+        title: '海雲台與烤腸',
+        items: [
+          {
+            id: 'd3-1',
+            time: '白天',
+            location: '海雲台（海邊散步）',
+            desc: '前往海雲台欣賞冬季湛藍海景與開闊沙灘，沿著海岸悠閒散步拍照。',
+            tip: '海邊風大注意保暖，可備暖暖包',
+            badgeColor: 'aqua'
+          },
+          {
+            id: 'd3-2',
+            time: '下午',
+            location: '新世界百貨（Centum City）',
+            desc: '朝聖全球最大百貨公司，逛品牌服飾、美妝與美食街，冷的話直接在室內取暖逛街。',
+            tip: '位於地鐵 Centum City 站直通',
+            badgeColor: 'slate'
+          },
+          {
+            id: 'd3-3',
+            time: '晚上',
+            location: '晚餐：百花烤腸 / 烤腸料理',
+            desc: '炭火現烤香噴噴的烤腸，搭配鹽烤與辣味口味，配一杯飲料超滿足。',
+            tip: '「飲食」分頁已有百花烤腸 Google Maps 連結',
+            badgeColor: 'sunset'
+          }
+        ]
+      },
+      {
+        day: 4,
+        date: '1/5 (二)',
+        title: '早起搭機返台',
+        items: [
+          {
+            id: 'd4-1',
+            time: '早晨',
+            location: '早起退房 → 前往金海機場 (PUS)',
+            desc: '確認護照、轉接頭、充電器與隨身行李無遺漏，提早出發前往機場。',
+            tip: '建議預留充裕時間辦理登機與退稅',
+            badgeColor: 'slate'
+          },
+          {
+            id: 'd4-2',
+            time: '上午',
+            location: '搭飛機返回台灣',
+            desc: '順利完成托運與登機，帶著滿滿戰利品與回憶平安回家！',
+            tip: '行動電源務必放在隨身行李中',
+            badgeColor: 'aqua'
+          }
+        ]
+      }
+    ];
+
+    const hotelsData = [
+      {
+        name: '阿爾班飯店 Arban Hotel',
+        area: 'seomyeon',
+        areaLabel: '西面',
+        price: 'NT$ 2,200 – 3,200 / 晚',
+        distance: '距西面站 7 號出口步行 5 分鐘',
+        rating: 4.5,
+        tags: ['禁菸房型', '近地鐵站', '生活機能佳'],
+        pros: '位於西面最熱鬧商圈但鬧中取靜，周邊餐廳、便利商店與地下街步行即達。',
+        gradient: 'from-sky-400 to-cyan-500'
+      },
+      {
+        name: '樂天飯店釜山 Lotte Hotel Busan',
+        area: 'seomyeon',
+        areaLabel: '西面',
+        price: 'NT$ 4,500 – 6,800 / 晚',
+        distance: '直通西面站與樂天百貨',
+        rating: 4.8,
+        tags: ['五星級飯店', '直通百貨', '設施齊全'],
+        pros: '冬天不用吹冷風就能逛百貨、超市與免稅店，房間寬敞且服務品質極佳。',
+        gradient: 'from-blue-500 to-sky-400'
+      },
+      {
+        name: '海雲台拉維德阿特蘭飯店',
+        area: 'haeundae',
+        areaLabel: '海雲台',
+        price: 'NT$ 2,600 – 4,000 / 晚',
+        distance: '距海雲台站 5 號出口步行 4 分鐘',
+        rating: 4.6,
+        tags: ['高樓海景', '近沙灘', '熱門首選'],
+        pros: '高樓層即可眺望海雲台海景，樓下就是熱鬧的海雲台大街與傳統市場。',
+        gradient: 'from-cyan-400 to-blue-500'
+      },
+      {
+        name: '釜山新羅舒泰飯店 Shilla Stay',
+        area: 'haeundae',
+        areaLabel: '海雲台',
+        price: 'NT$ 3,200 – 4,800 / 晚',
+        distance: '距海雲台海水浴場步行 3 分鐘',
+        rating: 4.7,
+        tags: ['現代設計', '海景房型', '床鋪舒適'],
+        pros: '新羅集團旗下質感商旅，隔音與寢具評價高，頂樓露台可俯瞰海岸線。',
+        gradient: 'from-sky-500 to-indigo-400'
+      },
+      {
+        name: '釜山亞雲樹飯店 Aventree Hotel',
+        area: 'nampo',
+        areaLabel: '南浦洞',
+        price: 'NT$ 2,100 – 3,100 / 晚',
+        distance: '距札嘎其站 7 號出口步行 5 分鐘',
+        rating: 4.5,
+        tags: ['樓下即商圈', '近BIFF廣場', '中文友善'],
+        pros: '下樓就是光復路商圈與國際市場，步行可達札嘎其市場，吃貨首選。',
+        gradient: 'from-teal-400 to-sky-500'
+      },
+      {
+        name: '格里芬灣飯店 Griffin Bay Hotel',
+        area: 'nampo',
+        areaLabel: '南浦洞',
+        price: 'NT$ 1,900 – 2,800 / 晚',
+        distance: '距南浦站 2 號出口步行 3 分鐘',
+        rating: 4.4,
+        tags: ['CP值高', '影島海景', '新穎乾淨'],
+        pros: '面對釜山港與影島大橋，房間設計明亮簡約，價格親民且交通便利。',
+        gradient: 'from-sky-400 to-teal-400'
+      }
+    ];
+
+    const foodData = [
+      {
+        name: '百花烤腸',
+        area: '南浦洞 / 札嘎其',
+        category: 'meal',
+        categoryLabel: '在地正餐',
+        price: '₩15,000 – 25,000 (約 NT$ 360–600)',
+        tip: '札嘎其在地老字號炭火烤牛腸，必點鹽烤與辣味各半，越嚼越香！',
+        accent: 'bg-sky-50 text-sky-700',
+        mapUrl: 'https://maps.app.goo.gl/52RH4NSso2nxNaWAA'
+      },
+      {
+        name: '螞蟻家 本店',
+        area: '南浦洞 / 國際市場',
+        category: 'meal',
+        categoryLabel: '在地正餐',
+        price: '₩13,000 – 15,000 (約 NT$ 310–360)',
+        tip: '釜山必吃辣炒章魚（章魚＋肥腸＋鮮蝦），拌上白飯、海苔碎與豆芽菜超級下飯。',
+        accent: 'bg-sky-50 text-sky-700',
+        mapUrl: 'https://maps.app.goo.gl/zqFqUgCzGxEiasrN9'
+      },
+      {
+        name: '巨大牛肉湯飯',
+        area: '釜山 / 在地推薦',
+        category: 'meal',
+        categoryLabel: '在地正餐',
+        price: '₩12,000 – 18,000 (約 NT$ 290–430)',
+        tip: '熱騰騰的濃郁牛肉湯飯，冬天來一碗暖胃又飽足。',
+        accent: 'bg-sky-50 text-sky-700',
+        mapUrl: 'https://maps.app.goo.gl/REir8GpC2CLByobq5'
+      },
+      {
+        name: '味贊王鹽烤肉 富平店',
+        area: '南浦洞 / 富平',
+        category: 'meal',
+        categoryLabel: '在地正餐',
+        price: '₩14,000 – 18,000 / 份 (約 NT$ 340–430)',
+        tip: '厚切熟成豬五花與梅花肉，店員全程代烤到金黃酥脆，配紫蘇葉與泡菜超滿足。',
+        accent: 'bg-sky-50 text-sky-700',
+        mapUrl: 'https://maps.app.goo.gl/X2bX6LyMeZ7nAj8H9'
+      },
+      {
+        name: '情炊間 釜山驛店',
+        area: '釜山站 / 草梁',
+        category: 'meal',
+        categoryLabel: '在地正餐',
+        price: '₩12,000 – 20,000 (約 NT$ 290–480)',
+        tip: '靠近釜山站的高評價韓式料理，熱騰騰鍋物與小菜很適合冬日暖胃。',
+        accent: 'bg-sky-50 text-sky-700',
+        mapUrl: 'https://maps.app.goo.gl/pQhhUguiD97JiTs46'
+      },
+      {
+        name: '李在模披薩 本店',
+        area: '南浦洞 / 光復路',
+        category: 'meal',
+        categoryLabel: '在地正餐',
+        price: '₩22,000 – 30,000 (約 NT$ 530–720)',
+        tip: '釜山超人氣排隊披薩！必點招牌起司餅皮與地瓜慕斯口味，起司超濃郁拉絲。',
+        accent: 'bg-sky-50 text-sky-700',
+        mapUrl: 'https://maps.app.goo.gl/Poo77CW3Aqx8pav7A'
+      },
+      {
+        name: '星巴克 (Starbucks)',
+        area: '釜山 / 咖啡廳',
+        category: 'cafe',
+        categoryLabel: '咖啡廳與甜點',
+        price: '₩4,500 – 7,500 (約 NT$ 110–180)',
+        tip: '韓國限定季節飲品與馬克杯必看，逛街冷了進來喝杯熱拿鐵休息剛剛好。',
+        accent: 'bg-amber-50 text-amber-700',
+        mapUrl: 'https://maps.app.goo.gl/fXKHzX9GmCbzce888'
+      },
+      {
+        name: '東大門獵奇辣炒年糕',
+        area: '釜山 / 韓式小吃',
+        category: 'street',
+        categoryLabel: '街邊小吃',
+        price: '₩14,000 – 18,000 (約 NT$ 340–430)',
+        tip: '韓國超人氣超辣起司辣炒年糕，份量很大適合多人分食，不吃太辣記得選微辣！',
+        accent: 'bg-orange-50 text-orange-700',
+        mapUrl: 'https://maps.app.goo.gl/gfFw9NU6CcRqdPMj8'
+      },
+      {
+        name: '豬肉湯飯',
+        area: '釜山 / 在地推薦',
+        category: 'meal',
+        categoryLabel: '在地正餐',
+        price: '₩9,500 – 12,000 (約 NT$ 230–290)',
+        tip: '釜山經典暖胃美食，可依個人口味加入韭菜、蝦醬與辣醬調味。',
+        accent: 'bg-sky-50 text-sky-700',
+        mapUrl: 'https://maps.app.goo.gl/5cjeCNjXdYTX4hkE9?g_st=ic'
+      },
+      {
+        name: '松亭三代豬肉湯飯 / 雙胞胎',
+        area: '西面 / 大淵',
+        category: 'meal',
+        categoryLabel: '在地正餐',
+        price: '₩9,500 – 11,000 (約 NT$ 230)',
+        tip: '釜山靈魂美食！建議先喝原味湯頭，再加韭菜、辣醬與蝦醬提味。',
+        accent: 'bg-sky-50 text-sky-700'
+      },
+      {
+        name: '札嘎其市場 烤盲鰻與生魚片',
+        area: '南浦洞',
+        category: 'meal',
+        categoryLabel: '在地正餐',
+        price: '₩35,000 – 60,000 (約 NT$ 850)',
+        tip: '點微辣洋蔥醬炒盲鰻配海苔包飯，口感Q彈完全沒有腥味。',
+        accent: 'bg-sky-50 text-sky-700'
+      },
+      {
+        name: 'BIFF 廣場 堅果黑糖餅',
+        area: '南浦洞',
+        category: 'street',
+        categoryLabel: '街邊小吃',
+        price: '₩2,000 (約 NT$ 50)',
+        tip: '認明排隊最長的攤位，剪開塞滿葵花子與花生碎，趁熱吃超燙口美味！',
+        accent: 'bg-orange-50 text-orange-700'
+      },
+      {
+        name: '古來思魚板 (Goraesa Eomuk)',
+        area: '海雲台',
+        category: 'street',
+        categoryLabel: '街邊小吃',
+        price: '₩2,500 – 4,500 (約 NT$ 60–110)',
+        tip: '超多口味如起司、鮮蝦、辣味，店內有免費熱魚板湯可以喝到暖呼呼。',
+        accent: 'bg-orange-50 text-orange-700'
+      },
+      {
+        name: '密陽血腸豬肉湯飯',
+        area: '海雲台',
+        category: 'meal',
+        categoryLabel: '在地正餐',
+        price: '₩10,000 – 12,000 (約 NT$ 250)',
+        tip: '24 小時營業，宵夜或早餐都很適合，不敢吃血腸也可點純豬肉湯飯。',
+        accent: 'bg-sky-50 text-sky-700'
+      },
+      {
+        name: '尾浦末家 炭烤貝類與海鮮',
+        area: '海雲台 / 尾浦',
+        category: 'meal',
+        categoryLabel: '在地正餐',
+        price: '₩40,000 – 75,000 (約 NT$ 980)',
+        tip: '窗邊座位可邊看海邊吃起司烤扇貝，最後再加點一碗海鮮拉麵收尾。',
+        accent: 'bg-sky-50 text-sky-700'
+      },
+      {
+        name: '廣安里海景咖啡廳 (Cafe)',
+        area: '廣安里',
+        category: 'cafe',
+        categoryLabel: '咖啡廳與甜點',
+        price: '₩6,000 – 8,500 (約 NT$ 150–210)',
+        tip: '挑選面向廣安大橋的 2、3 樓窗邊位，下午 16:30 入座可一次看夕陽與夜景。',
+        accent: 'bg-amber-50 text-amber-700'
+      },
+      {
+        name: '白淺灘 影島海景咖啡廳',
+        area: '影島 / 白淺灘',
+        category: 'cafe',
+        categoryLabel: '咖啡廳與甜點',
+        price: '₩6,500 – 9,000 (約 NT$ 160–220)',
+        tip: '純白地中海風建築搭配冬日陽光與蔚藍大海，必點海鹽拿鐵與草莓蛋糕。',
+        accent: 'bg-amber-50 text-amber-700'
+      }
+    ];
+
+    // --- STATE ---
+    let currentDay = 1;
+    let checkedItems = JSON.parse(localStorage.getItem('busan2027_checked') || '{}');
+    let currentHotelFilter = 'all';
+    let currentFoodFilter = 'all';
+
+    // Default Packing Items Data (17 items)
+    const defaultPackingItems = [
+      { id: 'pk-1', category: 'docs', name: '錢包', note: '韓元現金與海外信用卡', custom: false },
+      { id: 'pk-2', category: 'docs', name: '護照', note: '效期 6 個月以上，建議存手機影本', custom: false },
+      { id: 'pk-3', category: 'clothes', name: '三天的衣服', note: '1 月約 0°C – 8°C，建議洋蔥式穿搭', custom: false },
+      { id: 'pk-4', category: 'clothes', name: '毛帽', note: '海邊風大保暖必備', custom: false },
+      { id: 'pk-5', category: 'clothes', name: '手套', note: '建議準備觸控手套方便滑手機拍照', custom: false },
+      { id: 'pk-6', category: 'clothes', name: '外套', note: '防風厚羽絨外套或大衣', custom: false },
+      { id: 'pk-7', category: 'clothes', name: '拖鞋', note: '住宿室內穿著用', custom: false },
+      { id: 'pk-8', category: 'electronics', name: '轉接頭', note: '韓國插座為 220V 雙圓孔', custom: false },
+      { id: 'pk-9', category: 'electronics', name: '充電線', note: '手機與行動電源充電線', custom: false },
+      { id: 'pk-10', category: 'electronics', name: '行動電源', note: '低溫耗電快，務必隨身攜帶不可托運', custom: false },
+      { id: 'pk-11', category: 'electronics', name: '吹風機', note: '若自備請注意韓國 220V 電壓規格', custom: false },
+      { id: 'pk-12', category: 'daily', name: '衛生紙', note: '隨身包與面紙', custom: false },
+      { id: 'pk-13', category: 'daily', name: '雨傘', note: '摺疊晴雨兩用傘', custom: false },
+      { id: 'pk-14', category: 'daily', name: '塑膠袋', note: '裝換洗衣物或垃圾備用', custom: false },
+      { id: 'pk-15', category: 'daily', name: '牙刷牙膏', note: '⚠️ 住宿提醒：牙刷要自己帶！', custom: false },
+      { id: 'pk-16', category: 'daily', name: '毛巾', note: '個人盥洗用毛巾', custom: false },
+      { id: 'pk-17', category: 'daily', name: '隱眼', note: '隱形眼鏡、藥水或日拋', custom: false }
+    ];
+
+    const packingCategoryLabels = {
+      docs: { label: '證件與金錢', style: 'bg-sky-50 text-sky-700' },
+      clothes: { label: '保暖衣物', style: 'bg-indigo-50 text-indigo-700' },
+      electronics: { label: '電子產品', style: 'bg-cyan-50 text-cyan-700' },
+      daily: { label: '日用與藥品', style: 'bg-amber-50 text-amber-700' }
+    };
+
+    let customPackingItems = JSON.parse(localStorage.getItem('busan2027_custom_packing') || '[]');
+    let checkedPacking = JSON.parse(localStorage.getItem('busan2027_packing_checked') || '{}');
+    let currentPackingFilter = 'all';
+
+    // --- TOAST ---
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-text').textContent = msg;
+      toast.classList.remove('opacity-0', 'translate-y-3');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-3');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2000);
+    }
+
+    // --- CLIPBOARD COPY (iFrame safe) ---
+    function copyText(text, successMsg) {
+      const tempInput = document.createElement('textarea');
+      tempInput.value = text;
+      tempInput.style.position = 'fixed';
+      tempInput.style.opacity = '0';
+      document.body.appendChild(tempInput);
+      tempInput.focus();
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg || '已複製到剪貼簿 ✓');
+      } catch (err) {
+        showToast('複製失敗，請手動選取文字');
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // --- TAB SWITCHING ---
+    function switchTab(tabName) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      const target = document.getElementById(`panel-${tabName}`);
+      if (target) target.classList.add('active');
+
+      document.querySelectorAll('.nav-tab').forEach(btn => {
+        const isActive = btn.dataset.tab === tabName;
+        if (isActive) {
+          btn.classList.add('bg-aqua-500', 'text-white', 'shadow-sm');
+          btn.classList.remove('text-slate-600', 'hover:text-aqua-600', 'hover:bg-white/70');
+        } else {
+          btn.classList.remove('bg-aqua-500', 'text-white', 'shadow-sm');
+          btn.classList.add('text-slate-600');
+          if (!btn.closest('.md\\:hidden')) {
+            btn.classList.add('hover:text-aqua-600', 'hover:bg-white/70');
+          }
+        }
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    document.querySelectorAll('.nav-tab').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    // --- TAB 1: ITINERARY ---
+    function updateProgress() {
+      const total = itineraryData.reduce((sum, d) => sum + d.items.length, 0);
+      const done = Object.values(checkedItems).filter(Boolean).length;
+      const pct = total ? Math.round((done / total) * 100) : 0;
+      document.getElementById('itinerary-progress-bar').style.width = `${pct}%`;
+      document.getElementById('itinerary-progress-text').textContent = `${done} / ${total} 完成`;
+    }
+
+    function renderDayPills() {
+      const container = document.getElementById('day-pills');
+      container.innerHTML = itineraryData.map(d => {
+        const active = d.day === currentDay;
+        return `
+          <button onclick="selectDay(${d.day})"
+            class="shrink-0 px-4 py-2.5 rounded-2xl text-left transition-all border ${
+              active
+                ? 'bg-aqua-500 text-white border-aqua-500 shadow-md shadow-aqua-500/20'
+                : 'bg-white text-slate-700 border-slate-200 hover:border-aqua-300 hover:bg-aqua-50'
+            }">
+            <div class="text-[11px] font-bold ${active ? 'text-aqua-100' : 'text-aqua-600'}">Day ${d.day}・${d.date}</div>
+            <div class="text-sm font-bold whitespace-nowrap">${d.title}</div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectDay(day) {
+      currentDay = day;
+      renderDayPills();
+      renderTimeline();
+    }
+
+    function toggleCheck(itemId) {
+      checkedItems[itemId] = !checkedItems[itemId];
+      localStorage.setItem('busan2027_checked', JSON.stringify(checkedItems));
+      updateProgress();
+      showToast(checkedItems[itemId] ? '已標記為完成 ✓' : '已取消完成狀態');
+    }
+
+    function renderTimeline() {
+      const dayObj = itineraryData.find(d => d.day === currentDay);
+      const container = document.getElementById('itinerary-timeline');
+      const badgeStyles = {
+        aqua: 'bg-aqua-50 text-aqua-700 border-aqua-200',
+        sunset: 'bg-orange-50 text-orange-700 border-orange-200',
+        slate: 'bg-slate-100 text-slate-600 border-slate-200'
+      };
+
+      const itemsHtml = dayObj.items.map(item => {
+        const isChecked = !!checkedItems[item.id];
+        return `
+          <label class="relative flex items-start gap-3 sm:gap-4 cursor-pointer group">
+            <!-- Timeline Dot -->
+            <span class="absolute -left-6 sm:-left-8 top-4 w-4 h-4 rounded-full bg-white border-[3px] border-aqua-400 shadow-sm group-hover:scale-110 transition-transform z-10"></span>
+
+            <input type="checkbox" class="custom-checkbox sr-only" ${isChecked ? 'checked' : ''} onchange="toggleCheck('${item.id}')" />
+            <div class="flex-1 w-full">
+              <div class="item-card card-hover bg-white border border-aqua-100 rounded-2xl p-4 sm:p-5 shadow-sm flex flex-col sm:flex-row sm:items-start gap-3 transition-all">
+                <!-- Left Check + Time -->
+                <div class="flex items-center sm:flex-col sm:items-start gap-2.5 sm:gap-1 sm:w-20 shrink-0">
+                  <div class="w-5 h-5 rounded-md border-2 border-aqua-300 flex items-center justify-center transition-colors ${isChecked ? 'bg-aqua-500 border-aqua-500 text-white' : 'bg-white text-transparent'}">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                    </svg>
+                  </div>
+                  <span class="text-sm font-extrabold text-aqua-600 tabular-nums">${item.time}</span>
+                </div>
+
+                <!-- Content -->
+                <div class="flex-1 space-y-1.5">
+                  <h3 class="item-title text-base sm:text-lg font-bold text-slate-900 leading-snug">${item.location}</h3>
+                  <p class="text-sm text-slate-600 leading-relaxed">${item.desc}</p>
+                  <div class="pt-1">
+                    <span class="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full border ${badgeStyles[item.badgeColor] || badgeStyles.aqua}">
+                      💡 ${item.tip}
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </label>
+        `;
+      }).join('');
+
+      container.innerHTML = `<div class="absolute left-2 sm:left-3 top-2 bottom-2 w-0.5 bg-aqua-200 rounded-full"></div>` + itemsHtml;
+      updateProgress();
+    }
+
+    // Re-render visual checkbox fill cleanly when clicked
+    document.addEventListener('change', (e) => {
+      if (e.target.classList.contains('custom-checkbox')) {
+        renderTimeline();
+      }
+    });
+
+    // --- TAB 3: HOTELS ---
+    function renderHotels() {
+      const grid = document.getElementById('hotel-grid');
+      const filtered = currentHotelFilter === 'all'
+        ? hotelsData
+        : hotelsData.filter(h => h.area === currentHotelFilter);
+
+      grid.innerHTML = filtered.map(h => `
+        <article class="card-hover bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden flex flex-col">
+          <!-- Ocean Gradient Banner -->
+          <div class="h-28 bg-gradient-to-br ${h.gradient} p-4 flex flex-col justify-between relative overflow-hidden">
+            <svg class="absolute -right-6 -bottom-8 w-28 h-28 text-white/15" viewBox="0 0 200 200" fill="currentColor">
+              <circle cx="100" cy="100" r="100"/>
+            </svg>
+            <div class="flex items-center justify-between relative z-10">
+              <span class="bg-white/25 backdrop-blur-sm text-white text-xs font-bold px-2.5 py-1 rounded-full border border-white/30">
+                ${h.areaLabel}
+              </span>
+              <span class="inline-flex items-center gap-1 bg-white text-slate-800 text-xs font-bold px-2 py-0.5 rounded-full shadow-sm">
+                <span class="text-sunset-500">★</span> ${h.rating}
+              </span>
+            </div>
+            <div class="text-white font-bold text-base leading-tight relative z-10 drop-shadow-sm">${h.name}</div>
+          </div>
+
+          <!-- Body -->
+          <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div class="space-y-2.5">
+              <div class="text-sm font-extrabold text-aqua-600">${h.price}</div>
+              <div class="text-xs text-slate-500 flex items-center gap-1.5 font-medium">
+                <span>🚇</span> ${h.distance}
+              </div>
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                ${h.tags.map(t => `<span class="text-[11px] font-semibold bg-aqua-50 text-aqua-700 px-2.5 py-0.5 rounded-full">${t}</span>`).join('')}
+              </div>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed pt-1">${h.pros}</p>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    document.querySelectorAll('.hotel-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentHotelFilter = btn.dataset.filter;
+        document.querySelectorAll('.hotel-filter-btn').forEach(b => {
+          b.className = b === btn
+            ? 'hotel-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-aqua-500 text-white shadow-sm transition-all'
+            : 'hotel-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-aqua-300 hover:text-aqua-600 transition-all';
+        });
+        renderHotels();
+      });
+    });
+
+    // --- TAB 4: FOOD ---
+    function renderFood() {
+      const grid = document.getElementById('food-grid');
+      const filtered = currentFoodFilter === 'all'
+        ? foodData
+        : foodData.filter(f => f.category === currentFoodFilter);
+
+      grid.innerHTML = filtered.map(f => `
+        <article class="card-hover bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden flex flex-col justify-between">
+          <div>
+            ${f.image ? `
+              <div class="h-44 w-full bg-aqua-50 overflow-hidden">
+                <img src="${f.image}" alt="${f.name}" onerror="this.style.display='none'" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" />
+              </div>
+            ` : ''}
+            <div class="p-5 space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-bold px-2.5 py-1 rounded-full ${f.accent}">${f.categoryLabel}</span>
+                <span class="text-xs font-medium text-slate-400">📍 ${f.area}</span>
+              </div>
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 leading-snug">${f.name}</h3>
+              <div class="text-xs font-bold text-aqua-600 bg-aqua-50/70 inline-block px-2.5 py-1 rounded-lg">${f.price}</div>
+              <p class="text-sm text-slate-600 leading-relaxed pt-1">
+                <span class="font-bold text-sunset-500">必點推薦：</span>${f.tip}
+              </p>
+            </div>
+          </div>
+          ${f.mapUrl ? `
+            <div class="px-5 pb-5 pt-1">
+              <a href="${f.mapUrl}" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-1.5 w-full py-2 rounded-xl bg-aqua-50 hover:bg-aqua-100 text-aqua-700 border border-aqua-200 text-xs font-bold transition-colors">
+                📍 在 Google Maps 開啟
+              </a>
+            </div>
+          ` : ''}
+        </article>
+      `).join('');
+    }
+
+    document.querySelectorAll('.food-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentFoodFilter = btn.dataset.filter;
+        document.querySelectorAll('.food-filter-btn').forEach(b => {
+          b.className = b === btn
+            ? 'food-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-aqua-500 text-white shadow-sm transition-all'
+            : 'food-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-aqua-300 hover:text-aqua-600 transition-all';
+        });
+        renderFood();
+      });
+    });
+
+    // --- TAB 5: PACKING LIST ---
+    function getAllPackingItems() {
+      return [...defaultPackingItems, ...customPackingItems];
+    }
+
+    function updatePackingProgress() {
+      const all = getAllPackingItems();
+      const total = all.length;
+      const done = all.filter(i => checkedPacking[i.id]).length;
+      const pct = total ? Math.round((done / total) * 100) : 0;
+      document.getElementById('packing-progress-bar').style.width = `${pct}%`;
+      document.getElementById('packing-progress-text').textContent = `已準備 ${done} / ${total} 項`;
+      const heroCountEl = document.getElementById('hero-packing-count');
+      if (heroCountEl) heroCountEl.textContent = total;
+    }
+
+    function togglePackingItem(id) {
+      checkedPacking[id] = !checkedPacking[id];
+      localStorage.setItem('busan2027_packing_checked', JSON.stringify(checkedPacking));
+      updatePackingProgress();
+      renderPackingList();
+    }
+
+    function deleteCustomPackingItem(id) {
+      customPackingItems = customPackingItems.filter(item => item.id !== id);
+      delete checkedPacking[id];
+      localStorage.setItem('busan2027_custom_packing', JSON.stringify(customPackingItems));
+      localStorage.setItem('busan2027_packing_checked', JSON.stringify(checkedPacking));
+      updatePackingProgress();
+      renderPackingList();
+      showToast('已刪除自訂物品');
+    }
+
+    function renderPackingList() {
+      const grid = document.getElementById('packing-grid');
+      const all = getAllPackingItems();
+      const filtered = currentPackingFilter === 'all'
+        ? all
+        : all.filter(i => i.category === currentPackingFilter);
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="col-span-full text-center py-10 bg-white rounded-2xl border border-dashed border-slate-200 text-slate-400 text-sm">此分類目前沒有物品，可以在上方表單新增！</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => {
+        const isChecked = !!checkedPacking[item.id];
+        const cat = packingCategoryLabels[item.category] || packingCategoryLabels.daily;
+        return `
+          <div class="bg-white border ${isChecked ? 'border-slate-200 bg-slate-50/70 opacity-80' : 'border-aqua-100'} rounded-2xl p-4 shadow-sm flex items-start gap-3 transition-all">
+            <button onclick="togglePackingItem('${item.id}')" class="mt-0.5 w-5 h-5 shrink-0 rounded-md border-2 flex items-center justify-center transition-colors ${isChecked ? 'bg-aqua-500 border-aqua-500 text-white' : 'border-aqua-300 bg-white text-transparent hover:border-aqua-500'}">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+              </svg>
+            </button>
+            <div class="flex-1 min-w-0 cursor-pointer" onclick="togglePackingItem('${item.id}')">
+              <div class="flex flex-wrap items-center gap-2 mb-1">
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${cat.style}">${cat.label}</span>
+                ${item.custom ? '<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-orange-50 text-orange-600">自訂</span>' : ''}
+              </div>
+              <div class="text-sm font-bold ${isChecked ? 'line-through text-slate-400' : 'text-slate-900'}">${item.name}</div>
+              ${item.note ? `<div class="text-xs text-slate-500 mt-0.5">${item.note}</div>` : ''}
+            </div>
+            ${item.custom ? `
+              <button onclick="deleteCustomPackingItem('${item.id}')" title="刪除" class="p-1.5 text-slate-400 hover:text-rose-500 hover:bg-rose-50 rounded-lg transition-colors shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+              </button>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+      updatePackingProgress();
+    }
+
+    document.getElementById('packing-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = document.getElementById('packing-item-input');
+      const category = document.getElementById('packing-category-select').value;
+      const name = input.value.trim();
+      if (!name) return;
+
+      customPackingItems.unshift({
+        id: 'custom-' + Date.now(),
+        category,
+        name,
+        note: '',
+        custom: true
+      });
+      localStorage.setItem('busan2027_custom_packing', JSON.stringify(customPackingItems));
+      input.value = '';
+      renderPackingList();
+      showToast('＋ 已新增至攜帶物品清單');
+    });
+
+    document.querySelectorAll('.packing-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentPackingFilter = btn.dataset.filter;
+        document.querySelectorAll('.packing-filter-btn').forEach(b => {
+          b.className = b === btn
+            ? 'packing-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-aqua-500 text-white shadow-sm transition-all'
+            : 'packing-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-aqua-300 hover:text-aqua-600 transition-all';
+        });
+        renderPackingList();
+      });
+    });
+
+    // --- INIT ---
+    renderDayPills();
+    renderTimeline();
+    renderHotels();
+    renderFood();
+    renderPackingList();
+    switchTab('itinerary');
+  </script>
+</body>
+</html>
